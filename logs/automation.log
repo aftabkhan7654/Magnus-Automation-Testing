@@ -1,0 +1,366 @@
+2026-07-14 08:47:34,688 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 08:47:34,913 | INFO | Entering password: jobprogram
+2026-07-14 08:47:35,045 | INFO | Clicking Login Button
+2026-07-14 08:47:59,973 | INFO | ========== Test Started ==========
+2026-07-14 08:47:59,973 | INFO | Logging into Magnus
+2026-07-14 08:47:59,973 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 08:48:00,195 | INFO | Entering password: jobprogram
+2026-07-14 08:48:00,328 | INFO | Clicking Login Button
+2026-07-14 08:48:00,445 | INFO | Checking Dashboard
+2026-07-14 08:49:14,976 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 08:49:15,195 | INFO | Entering password: jobprogram
+2026-07-14 08:49:15,311 | INFO | Clicking Login Button
+2026-07-14 08:49:40,327 | INFO | ========== Test Started ==========
+2026-07-14 08:49:40,327 | INFO | Logging into Magnus
+2026-07-14 08:49:40,327 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 08:49:40,517 | INFO | Entering password: jobprogram
+2026-07-14 08:49:40,639 | INFO | Clicking Login Button
+2026-07-14 08:49:40,732 | INFO | Checking Dashboard
+2026-07-14 08:50:27,621 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 08:50:27,893 | INFO | Entering password: jobprogram
+2026-07-14 08:50:28,017 | INFO | Clicking Login Button
+2026-07-14 08:50:52,928 | INFO | ========== Test Started ==========
+2026-07-14 08:50:52,928 | INFO | Logging into Magnus
+2026-07-14 08:50:52,928 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 08:50:53,170 | INFO | Entering password: jobprogram
+2026-07-14 08:50:53,294 | INFO | Clicking Login Button
+2026-07-14 08:50:53,385 | INFO | Checking Dashboard
+2026-07-14 08:50:53,386 | INFO | Login Successful
+2026-07-14 08:57:05,994 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 08:57:06,166 | INFO | Entering password: jobprogram
+2026-07-14 08:57:06,286 | INFO | Clicking Login Button
+2026-07-14 08:59:32,015 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 08:59:32,218 | INFO | Entering password: jobprogram
+2026-07-14 08:59:32,377 | INFO | Clicking Login Button
+2026-07-14 09:00:15,964 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:00:16,210 | INFO | Entering password: jobprogram
+2026-07-14 09:00:16,395 | INFO | Clicking Login Button
+2026-07-14 09:04:54,081 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:04:54,296 | INFO | Entering password: jobprogram
+2026-07-14 09:04:54,446 | INFO | Clicking Login Button
+2026-07-14 09:06:46,164 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:06:46,373 | INFO | Entering password: jobprogram
+2026-07-14 09:06:46,508 | INFO | Clicking Login Button
+2026-07-14 09:08:30,622 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:08:30,837 | INFO | Entering password: jobprogram
+2026-07-14 09:08:30,988 | INFO | Clicking Login Button
+2026-07-14 09:08:46,025 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:08:46,227 | INFO | Entering password: jobprogram
+2026-07-14 09:08:46,372 | INFO | Clicking Login Button
+2026-07-14 09:08:50,624 | INFO | Entering username: wrong@test.com
+2026-07-14 09:08:50,805 | INFO | Entering password: jobprogram
+2026-07-14 09:08:50,936 | INFO | Clicking Login Button
+2026-07-14 09:08:55,880 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:08:56,075 | INFO | Entering password: wrong123
+2026-07-14 09:08:56,218 | INFO | Clicking Login Button
+2026-07-14 09:09:00,405 | INFO | Entering username: wrong@test.com
+2026-07-14 09:09:00,580 | INFO | Entering password: wrong123
+2026-07-14 09:09:00,742 | INFO | Clicking Login Button
+2026-07-14 09:09:04,949 | INFO | Entering username: 
+2026-07-14 09:09:05,074 | INFO | Entering password: jobprogram
+2026-07-14 09:09:05,205 | INFO | Clicking Login Button
+2026-07-14 09:09:09,434 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:09:09,643 | INFO | Entering password: 
+2026-07-14 09:09:09,766 | INFO | Clicking Login Button
+2026-07-14 09:09:13,979 | INFO | Entering username: 
+2026-07-14 09:09:14,114 | INFO | Entering password: 
+2026-07-14 09:09:14,235 | INFO | Clicking Login Button
+2026-07-14 09:10:15,689 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:10:15,911 | INFO | Entering password: jobprogram
+2026-07-14 09:10:16,028 | INFO | Clicking Login Button
+2026-07-14 09:10:30,980 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:10:31,202 | INFO | Entering password: jobprogram
+2026-07-14 09:10:31,347 | INFO | Clicking Login Button
+2026-07-14 09:10:35,872 | INFO | Entering username: wrong@test.com
+2026-07-14 09:10:36,052 | INFO | Entering password: jobprogram
+2026-07-14 09:10:36,174 | INFO | Clicking Login Button
+2026-07-14 09:10:41,005 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:10:41,246 | INFO | Entering password: wrong123
+2026-07-14 09:10:41,376 | INFO | Clicking Login Button
+2026-07-14 09:10:45,718 | INFO | Entering username: wrong@test.com
+2026-07-14 09:10:45,892 | INFO | Entering password: wrong123
+2026-07-14 09:10:46,037 | INFO | Clicking Login Button
+2026-07-14 09:10:50,814 | INFO | Entering username: 
+2026-07-14 09:10:50,973 | INFO | Entering password: jobprogram
+2026-07-14 09:10:51,120 | INFO | Clicking Login Button
+2026-07-14 09:10:55,646 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:10:55,928 | INFO | Entering password: 
+2026-07-14 09:10:56,029 | INFO | Clicking Login Button
+2026-07-14 09:11:01,028 | INFO | Entering username: 
+2026-07-14 09:11:01,146 | INFO | Entering password: 
+2026-07-14 09:11:01,223 | INFO | Clicking Login Button
+2026-07-14 09:12:15,761 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:12:15,963 | INFO | Entering password: jobprogram
+2026-07-14 09:12:16,114 | INFO | Clicking Login Button
+2026-07-14 09:12:31,701 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:12:31,928 | INFO | Entering password: jobprogram
+2026-07-14 09:12:32,058 | INFO | Clicking Login Button
+2026-07-14 09:12:32,160 | INFO | Logging into Magnus
+2026-07-14 09:12:32,160 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:12:36,526 | INFO | Entering username: wrong@test.com
+2026-07-14 09:12:36,696 | INFO | Entering password: jobprogram
+2026-07-14 09:12:36,831 | INFO | Clicking Login Button
+2026-07-14 09:12:36,935 | INFO | Logging into Magnus
+2026-07-14 09:12:36,935 | INFO | Entering username: wrong@test.com
+2026-07-14 09:12:37,142 | INFO | Entering password: jobprogram
+2026-07-14 09:12:37,259 | INFO | Clicking Login Button
+2026-07-14 09:12:37,345 | INFO | Checking Dashboard
+2026-07-14 09:12:37,345 | INFO | Login Successful
+2026-07-14 09:12:41,296 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:12:41,521 | INFO | Entering password: wrong123
+2026-07-14 09:12:41,640 | INFO | Clicking Login Button
+2026-07-14 09:12:41,744 | INFO | Logging into Magnus
+2026-07-14 09:12:41,744 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:12:41,981 | INFO | Entering password: wrong123
+2026-07-14 09:12:42,136 | INFO | Clicking Login Button
+2026-07-14 09:12:42,221 | INFO | Checking Dashboard
+2026-07-14 09:12:42,221 | INFO | Login Successful
+2026-07-14 09:12:46,375 | INFO | Entering username: wrong@test.com
+2026-07-14 09:12:46,583 | INFO | Entering password: wrong123
+2026-07-14 09:12:46,711 | INFO | Clicking Login Button
+2026-07-14 09:12:46,807 | INFO | Logging into Magnus
+2026-07-14 09:12:46,807 | INFO | Entering username: wrong@test.com
+2026-07-14 09:12:47,016 | INFO | Entering password: wrong123
+2026-07-14 09:12:47,164 | INFO | Clicking Login Button
+2026-07-14 09:12:47,247 | INFO | Checking Dashboard
+2026-07-14 09:12:47,247 | INFO | Login Successful
+2026-07-14 09:12:51,724 | INFO | Entering username: 
+2026-07-14 09:12:51,901 | INFO | Entering password: jobprogram
+2026-07-14 09:12:52,049 | INFO | Clicking Login Button
+2026-07-14 09:12:52,155 | INFO | Logging into Magnus
+2026-07-14 09:12:52,155 | INFO | Entering username: 
+2026-07-14 09:12:52,282 | INFO | Entering password: jobprogram
+2026-07-14 09:12:52,460 | INFO | Clicking Login Button
+2026-07-14 09:12:52,532 | INFO | Checking Dashboard
+2026-07-14 09:12:52,532 | INFO | Login Successful
+2026-07-14 09:12:57,042 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:12:57,276 | INFO | Entering password: 
+2026-07-14 09:12:57,398 | INFO | Clicking Login Button
+2026-07-14 09:12:57,502 | INFO | Logging into Magnus
+2026-07-14 09:12:57,502 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:12:57,746 | INFO | Entering password: 
+2026-07-14 09:12:57,846 | INFO | Clicking Login Button
+2026-07-14 09:12:57,928 | INFO | Checking Dashboard
+2026-07-14 09:12:57,929 | INFO | Login Successful
+2026-07-14 09:13:01,932 | INFO | Entering username: 
+2026-07-14 09:13:02,090 | INFO | Entering password: 
+2026-07-14 09:13:02,219 | INFO | Clicking Login Button
+2026-07-14 09:13:02,309 | INFO | Logging into Magnus
+2026-07-14 09:13:02,309 | INFO | Entering username: 
+2026-07-14 09:13:02,434 | INFO | Entering password: 
+2026-07-14 09:13:02,543 | INFO | Clicking Login Button
+2026-07-14 09:13:02,622 | INFO | Checking Dashboard
+2026-07-14 09:13:02,623 | INFO | Login Successful
+2026-07-14 09:17:19,985 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:17:20,185 | INFO | Entering password: jobprogram
+2026-07-14 09:17:20,305 | INFO | Clicking Login Button
+2026-07-14 09:17:35,904 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:17:36,118 | INFO | Entering password: jobprogram
+2026-07-14 09:17:36,246 | INFO | Clicking Login Button
+2026-07-14 09:17:36,336 | INFO | Logging into Magnus
+2026-07-14 09:17:36,336 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:17:41,261 | INFO | Entering username: wrong@test.com
+2026-07-14 09:17:41,442 | INFO | Entering password: jobprogram
+2026-07-14 09:17:41,567 | INFO | Clicking Login Button
+2026-07-14 09:17:41,705 | INFO | Logging into Magnus
+2026-07-14 09:17:41,705 | INFO | Entering username: wrong@test.com
+2026-07-14 09:17:41,989 | INFO | Entering password: jobprogram
+2026-07-14 09:17:42,094 | INFO | Clicking Login Button
+2026-07-14 09:17:42,173 | INFO | Checking Dashboard
+2026-07-14 09:17:42,173 | INFO | Login Successful
+2026-07-14 09:17:46,164 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:17:46,389 | INFO | Entering password: wrong123
+2026-07-14 09:17:46,509 | INFO | Clicking Login Button
+2026-07-14 09:17:46,611 | INFO | Logging into Magnus
+2026-07-14 09:17:46,611 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:17:46,897 | INFO | Entering password: wrong123
+2026-07-14 09:17:47,028 | INFO | Clicking Login Button
+2026-07-14 09:17:47,102 | INFO | Checking Dashboard
+2026-07-14 09:17:47,102 | INFO | Login Successful
+2026-07-14 09:17:51,672 | INFO | Entering username: wrong@test.com
+2026-07-14 09:17:51,849 | INFO | Entering password: wrong123
+2026-07-14 09:17:51,989 | INFO | Clicking Login Button
+2026-07-14 09:17:52,131 | INFO | Logging into Magnus
+2026-07-14 09:17:52,131 | INFO | Entering username: wrong@test.com
+2026-07-14 09:17:52,353 | INFO | Entering password: wrong123
+2026-07-14 09:17:52,481 | INFO | Clicking Login Button
+2026-07-14 09:17:52,556 | INFO | Checking Dashboard
+2026-07-14 09:17:52,557 | INFO | Login Successful
+2026-07-14 09:17:56,588 | INFO | Entering username: 
+2026-07-14 09:17:56,727 | INFO | Entering password: jobprogram
+2026-07-14 09:17:56,878 | INFO | Clicking Login Button
+2026-07-14 09:17:56,985 | INFO | Logging into Magnus
+2026-07-14 09:17:56,985 | INFO | Entering username: 
+2026-07-14 09:17:57,121 | INFO | Entering password: jobprogram
+2026-07-14 09:17:57,252 | INFO | Clicking Login Button
+2026-07-14 09:17:57,336 | INFO | Checking Dashboard
+2026-07-14 09:17:57,336 | INFO | Login Successful
+2026-07-14 09:18:01,280 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:18:01,507 | INFO | Entering password: 
+2026-07-14 09:18:01,635 | INFO | Clicking Login Button
+2026-07-14 09:18:01,735 | INFO | Logging into Magnus
+2026-07-14 09:18:01,735 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:18:01,997 | INFO | Entering password: 
+2026-07-14 09:18:02,087 | INFO | Clicking Login Button
+2026-07-14 09:18:02,154 | INFO | Checking Dashboard
+2026-07-14 09:18:02,154 | INFO | Login Successful
+2026-07-14 09:18:06,063 | INFO | Entering username: 
+2026-07-14 09:18:06,210 | INFO | Entering password: 
+2026-07-14 09:18:06,327 | INFO | Clicking Login Button
+2026-07-14 09:18:06,441 | INFO | Logging into Magnus
+2026-07-14 09:18:06,441 | INFO | Entering username: 
+2026-07-14 09:18:06,589 | INFO | Entering password: 
+2026-07-14 09:18:06,695 | INFO | Clicking Login Button
+2026-07-14 09:18:06,785 | INFO | Checking Dashboard
+2026-07-14 09:18:06,785 | INFO | Login Successful
+2026-07-14 09:20:21,845 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:20:22,072 | INFO | Entering password: jobprogram
+2026-07-14 09:20:22,189 | INFO | Clicking Login Button
+2026-07-14 09:20:27,062 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:20:27,288 | INFO | Entering password: jobprogram
+2026-07-14 09:20:27,429 | INFO | Clicking Login Button
+2026-07-14 09:20:27,518 | INFO | Logging into Magnus
+2026-07-14 09:20:27,518 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:20:32,004 | INFO | Entering username: wrong@test.com
+2026-07-14 09:20:32,207 | INFO | Entering password: jobprogram
+2026-07-14 09:20:32,350 | INFO | Clicking Login Button
+2026-07-14 09:20:32,461 | INFO | Logging into Magnus
+2026-07-14 09:20:32,461 | INFO | Entering username: wrong@test.com
+2026-07-14 09:20:32,644 | INFO | Entering password: jobprogram
+2026-07-14 09:20:32,775 | INFO | Clicking Login Button
+2026-07-14 09:20:32,857 | INFO | Checking Dashboard
+2026-07-14 09:20:32,857 | INFO | Login Successful
+2026-07-14 09:20:36,809 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:20:37,044 | INFO | Entering password: wrong123
+2026-07-14 09:20:37,179 | INFO | Clicking Login Button
+2026-07-14 09:20:37,304 | INFO | Logging into Magnus
+2026-07-14 09:20:37,304 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:20:37,560 | INFO | Entering password: wrong123
+2026-07-14 09:20:37,682 | INFO | Clicking Login Button
+2026-07-14 09:20:37,752 | INFO | Checking Dashboard
+2026-07-14 09:20:37,752 | INFO | Login Successful
+2026-07-14 09:20:41,675 | INFO | Entering username: wrong@test.com
+2026-07-14 09:20:41,881 | INFO | Entering password: wrong123
+2026-07-14 09:20:42,008 | INFO | Clicking Login Button
+2026-07-14 09:20:42,116 | INFO | Logging into Magnus
+2026-07-14 09:20:42,116 | INFO | Entering username: wrong@test.com
+2026-07-14 09:20:42,302 | INFO | Entering password: wrong123
+2026-07-14 09:20:42,434 | INFO | Clicking Login Button
+2026-07-14 09:20:42,521 | INFO | Checking Dashboard
+2026-07-14 09:20:42,521 | INFO | Login Successful
+2026-07-14 09:20:46,391 | INFO | Entering username: 
+2026-07-14 09:20:46,518 | INFO | Entering password: jobprogram
+2026-07-14 09:20:46,647 | INFO | Clicking Login Button
+2026-07-14 09:20:46,774 | INFO | Logging into Magnus
+2026-07-14 09:20:46,774 | INFO | Entering username: 
+2026-07-14 09:20:46,900 | INFO | Entering password: jobprogram
+2026-07-14 09:20:47,042 | INFO | Clicking Login Button
+2026-07-14 09:20:47,121 | INFO | Checking Dashboard
+2026-07-14 09:20:47,121 | INFO | Login Successful
+2026-07-14 09:20:51,042 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:20:51,250 | INFO | Entering password: 
+2026-07-14 09:20:51,363 | INFO | Clicking Login Button
+2026-07-14 09:20:51,465 | INFO | Logging into Magnus
+2026-07-14 09:20:51,466 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:20:51,732 | INFO | Entering password: 
+2026-07-14 09:20:51,837 | INFO | Clicking Login Button
+2026-07-14 09:20:51,915 | INFO | Checking Dashboard
+2026-07-14 09:20:51,915 | INFO | Login Successful
+2026-07-14 09:20:55,813 | INFO | Entering username: 
+2026-07-14 09:20:55,951 | INFO | Entering password: 
+2026-07-14 09:20:56,046 | INFO | Clicking Login Button
+2026-07-14 09:20:56,168 | INFO | Logging into Magnus
+2026-07-14 09:20:56,168 | INFO | Entering username: 
+2026-07-14 09:20:56,308 | INFO | Entering password: 
+2026-07-14 09:20:56,408 | INFO | Clicking Login Button
+2026-07-14 09:20:56,500 | INFO | Checking Dashboard
+2026-07-14 09:20:56,501 | INFO | Login Successful
+2026-07-14 09:22:08,931 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:22:09,197 | INFO | Entering password: jobprogram
+2026-07-14 09:22:09,312 | INFO | Clicking Login Button
+2026-07-14 09:22:13,697 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:22:13,936 | INFO | Entering password: jobprogram
+2026-07-14 09:22:14,065 | INFO | Clicking Login Button
+2026-07-14 09:22:14,163 | INFO | Logging into Magnus
+2026-07-14 09:22:14,163 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:22:18,797 | INFO | Entering username: wrong@test.com
+2026-07-14 09:22:18,998 | INFO | Entering password: jobprogram
+2026-07-14 09:22:19,123 | INFO | Clicking Login Button
+2026-07-14 09:22:19,229 | INFO | Logging into Magnus
+2026-07-14 09:22:19,229 | INFO | Entering username: wrong@test.com
+2026-07-14 09:22:19,414 | INFO | Entering password: jobprogram
+2026-07-14 09:22:19,559 | INFO | Clicking Login Button
+2026-07-14 09:22:19,642 | INFO | Checking Dashboard
+2026-07-14 09:22:19,642 | INFO | Login Successful
+2026-07-14 09:22:24,146 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:22:24,354 | INFO | Entering password: wrong123
+2026-07-14 09:22:24,479 | INFO | Clicking Login Button
+2026-07-14 09:22:24,575 | INFO | Logging into Magnus
+2026-07-14 09:22:24,575 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:22:24,843 | INFO | Entering password: wrong123
+2026-07-14 09:22:24,973 | INFO | Clicking Login Button
+2026-07-14 09:22:25,055 | INFO | Checking Dashboard
+2026-07-14 09:22:25,056 | INFO | Login Successful
+2026-07-14 09:22:28,931 | INFO | Entering username: wrong@test.com
+2026-07-14 09:22:29,093 | INFO | Entering password: wrong123
+2026-07-14 09:22:29,212 | INFO | Clicking Login Button
+2026-07-14 09:22:29,311 | INFO | Logging into Magnus
+2026-07-14 09:22:29,311 | INFO | Entering username: wrong@test.com
+2026-07-14 09:22:29,512 | INFO | Entering password: wrong123
+2026-07-14 09:22:29,653 | INFO | Clicking Login Button
+2026-07-14 09:22:29,743 | INFO | Checking Dashboard
+2026-07-14 09:22:29,743 | INFO | Login Successful
+2026-07-14 09:22:33,672 | INFO | Entering username: 
+2026-07-14 09:22:33,812 | INFO | Entering password: jobprogram
+2026-07-14 09:22:33,960 | INFO | Clicking Login Button
+2026-07-14 09:22:34,077 | INFO | Logging into Magnus
+2026-07-14 09:22:34,078 | INFO | Entering username: 
+2026-07-14 09:22:34,195 | INFO | Entering password: jobprogram
+2026-07-14 09:22:34,340 | INFO | Clicking Login Button
+2026-07-14 09:22:34,418 | INFO | Checking Dashboard
+2026-07-14 09:22:34,419 | INFO | Login Successful
+2026-07-14 09:22:38,339 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:22:38,561 | INFO | Entering password: 
+2026-07-14 09:22:38,695 | INFO | Clicking Login Button
+2026-07-14 09:22:38,795 | INFO | Logging into Magnus
+2026-07-14 09:22:38,795 | INFO | Entering username: training@jalaacademy.com
+2026-07-14 09:22:39,036 | INFO | Entering password: 
+2026-07-14 09:22:39,141 | INFO | Clicking Login Button
+2026-07-14 09:22:39,231 | INFO | Checking Dashboard
+2026-07-14 09:22:39,231 | INFO | Login Successful
+2026-07-14 09:22:43,628 | INFO | Entering username: 
+2026-07-14 09:22:43,803 | INFO | Entering password: 
+2026-07-14 09:22:43,931 | INFO | Clicking Login Button
+2026-07-14 09:22:44,030 | INFO | Logging into Magnus
+2026-07-14 09:22:44,031 | INFO | Entering username: 
+2026-07-14 09:22:44,168 | INFO | Entering password: 
+2026-07-14 09:22:44,270 | INFO | Clicking Login Button
+2026-07-14 09:22:44,347 | INFO | Checking Dashboard
+2026-07-14 09:22:44,347 | INFO | Login Successful
+2026-07-14 09:42:13,911 | INFO | Executing Valid Login Test
+2026-07-14 09:42:14,657 | INFO | Valid Login Passed
+2026-07-14 09:42:19,108 | INFO | Executing Invalid Username Test
+2026-07-14 09:42:24,230 | INFO | Executing Invalid Password Test
+2026-07-14 09:42:28,608 | INFO | Executing Invalid Credentials Test
+2026-07-14 09:42:33,247 | INFO | Executing Blank Username Test
+2026-07-14 09:42:38,289 | INFO | Executing Blank Password Test
+2026-07-14 09:42:43,389 | INFO | Executing Blank Credentials Test
+2026-07-14 09:49:36,836 | INFO | Executing Valid Login Test
+2026-07-14 09:49:52,926 | INFO | Executing Invalid Username Test
+2026-07-14 09:49:57,886 | INFO | Executing Invalid Password Test
+2026-07-14 09:50:02,973 | INFO | Executing Invalid Credentials Test
+2026-07-14 09:50:08,074 | INFO | Executing Blank Username Test
+2026-07-14 09:50:13,100 | INFO | Executing Blank Password Test
+2026-07-14 09:50:17,685 | INFO | Executing Blank Credentials Test
+2026-07-14 12:48:51,021 | INFO | Executing Valid Login Test
+2026-07-14 12:48:51,961 | INFO | Valid Login Passed
+2026-07-14 12:48:56,671 | INFO | Executing Invalid Username Test
+2026-07-14 12:49:02,948 | INFO | Executing Invalid Password Test
+2026-07-14 12:59:19,873 | INFO | Executing Valid Login Test
+2026-07-14 12:59:20,756 | INFO | Valid Login Passed
+2026-07-14 12:59:25,492 | INFO | Executing Invalid Username Test
+2026-07-14 12:59:30,164 | INFO | Executing Invalid Password Test
+2026-07-14 12:59:35,269 | INFO | Executing Invalid Credentials Test
+2026-07-14 12:59:40,022 | INFO | Executing Blank Username Test
+2026-07-14 12:59:44,629 | INFO | Executing Blank Password Test
+2026-07-14 12:59:49,552 | INFO | Executing Blank Credentials Test
